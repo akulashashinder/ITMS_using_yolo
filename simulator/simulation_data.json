@@ -1,0 +1,42 @@
+{
+  "time": 0,
+  "lanes": [
+    {
+      "lane": 0,
+      "direction": "right",
+      "passed": 0,
+      "waiting": 0,
+      "emergency": false
+    },
+    {
+      "lane": 1,
+      "direction": "down",
+      "passed": 0,
+      "waiting": 0,
+      "emergency": false
+    },
+    {
+      "lane": 2,
+      "direction": "left",
+      "passed": 0,
+      "waiting": 0,
+      "emergency": false
+    },
+    {
+      "lane": 3,
+      "direction": "up",
+      "passed": 0,
+      "waiting": 0,
+      "emergency": false
+    }
+  ],
+  "vehicle_types": {
+    "car": 0,
+    "bus": 0,
+    "truck": 0,
+    "rickshaw": 0,
+    "bike": 0,
+    "ambulance": 0
+  },
+  "events": []
+}

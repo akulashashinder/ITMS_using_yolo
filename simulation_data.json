@@ -1,0 +1,45 @@
+{
+  "time": 233,
+  "lanes": [
+    {
+      "lane": 0,
+      "direction": "right",
+      "passed": 77,
+      "waiting": 115,
+      "emergency": false
+    },
+    {
+      "lane": 1,
+      "direction": "down",
+      "passed": 85,
+      "waiting": 118,
+      "emergency": false
+    },
+    {
+      "lane": 2,
+      "direction": "left",
+      "passed": 18,
+      "waiting": 33,
+      "emergency": false
+    },
+    {
+      "lane": 3,
+      "direction": "up",
+      "passed": 29,
+      "waiting": 39,
+      "emergency": false
+    }
+  ],
+  "vehicle_types": {
+    "car": 62,
+    "bus": 62,
+    "truck": 66,
+    "rickshaw": 57,
+    "bike": 57,
+    "ambulance": 1
+  },
+  "events": [
+    "t=10: \ud83d\udea8 Ambulance detected in lane 3",
+    "t=26: \u2705 Signal priority given to lane 3"
+  ]
+}
